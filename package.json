@@ -1,0 +1,12 @@
+{
+  "name": "dossdyai-webhook",
+  "version": "1.0.0",
+  "description": "Stripe webhook + auto-delivery for The OpenClaw Blueprint",
+  "private": true,
+  "dependencies": {
+    "stripe": "^17.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
